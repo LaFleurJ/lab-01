@@ -23,7 +23,7 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
-        // com.example.petshop.Pet pet = new com.example.petshop.Pet("");
+        //Pet pet = new Pet("");
         Cat cat = new Cat("Lucy");
         Dog dog = new Dog("Snoopy");
 

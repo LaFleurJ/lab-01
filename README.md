@@ -8,6 +8,7 @@
 ## References and Resources
 
 List any resources used here, or simply put `N/A` if not applicable.
+Getter and Setters for Pet class generated as per lab description. 
 
 ## Verbal Collaboration
 
